@@ -22,11 +22,7 @@ When pulling changes, always include the submodules:
 
 From inside `~/dotfiles`, you can stow everything into your home directory:
 
-    stow. -t ~ .config
-
-Or only stow Neovim:
-
-    stow. -t ~ .config/nvim
+    stow. --adopt .
 
 Some configs require manual updates after installation:
 
